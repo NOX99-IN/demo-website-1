@@ -1,0 +1,6 @@
+{
+  "name": "BrightSmile Dental Care",
+  "description": "Modern dental clinic demo website in Bengaluru offering teeth cleaning, painless root canal, braces, implants, whitening, and kids dentistry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
